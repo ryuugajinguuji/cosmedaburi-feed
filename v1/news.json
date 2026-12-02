@@ -1,7 +1,33 @@
 {
-  "version": 211,
-  "generated_at": "2026-11-28T06:15:45.535Z",
+  "version": 212,
+  "generated_at": "2026-12-02T06:32:44.564Z",
   "items": [
+    {
+      "id": "2026-12-02-unknown-89fb5483",
+      "brand": "キスミー",
+      "product_line": "",
+      "released_at": "2026-12-02",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000001148.000002194.html",
+      "note": "",
+      "category": "eye",
+      "tier": 1,
+      "ogp_image_url": "https://prcdn.freetls.fastly.net/release_image/2194/1148/2194-1148-2ee42d191e8e0f2010d2700ef2a252da-2465x1214.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260",
+      "ogp_title": "【ＬＩＰＳベストコスメ２０２６ 眉マスカラ部門】「キスミー ヘビーローテーション カラーリングアイブロウEX」が、第１位を受賞！",
+      "ogp_description": "株式会社伊勢半のプレスリリース（2026年12月2日 14時00分）【ＬＩＰＳベストコスメ２０２６ 眉マスカラ部門】「キスミー ヘビーローテーション カラーリン…"
+    },
+    {
+      "id": "2026-12-02-unknown-bc6ebacb",
+      "brand": "エトヴォス",
+      "product_line": "",
+      "released_at": "2026-12-02",
+      "source_url": "https://woman.mynavi.jp/article/261202-2_12000673/",
+      "note": "",
+      "category": "eye",
+      "tier": 1,
+      "ogp_image_url": "https://cdn0.mynvwm.com/wp-content/uploads/2026/12/001-1.jpg",
+      "ogp_title": "【エトヴォス2027年春コスメ】肌がゆらぐ日だってメイクを楽しみたい！　赤み・テカリをカバーするベースメイク、深み×ツヤのアイシャドウなど全部チェック",
+      "ogp_description": null
+    },
     {
       "id": "2026-11-27-wonjungyo-006876b8",
       "brand": "Wonjungyo",
@@ -2595,32 +2621,6 @@
       "ogp_image_url": "https://oggi.jp/wp-content/uploads/2026/07/260713chatop.jpg",
       "ogp_title": "シャネル｜ゲーム着想の限定ウォッチ4モデル、ピクセルキャラクターやトランプなどをモチーフにブラック＆ホワイトで表現 | Oggi.jp",
       "ogp_description": null
-    },
-    {
-      "id": "2026-07-13-suqqu-fbe5627a",
-      "brand": "SUQQU",
-      "product_line": "",
-      "released_at": "2026-07-13",
-      "source_url": "https://cancam.jp/archives/1743537",
-      "note": "",
-      "category": "info",
-      "tier": 2,
-      "ogp_image_url": "https://cancam.jp/wp-content/uploads/2026/07/14/suqtop.jpg",
-      "ogp_title": "【SUQQU・7/17一部限定発売】貝殻の神秘的な輝きを閉じ込めた秋コレクションが美しい♡",
-      "ogp_description": "新作コスメをチェック！│コスメカレンダー 発売日：7月17日（金） ブランド：SUQQU 商品名：ブラー リク"
-    },
-    {
-      "id": "2026-07-13-unknown-01cc0f50",
-      "brand": "スック",
-      "product_line": "",
-      "released_at": "2026-07-13",
-      "source_url": "https://www.wwdjapan.com/articles/2448480",
-      "note": "",
-      "category": "lip",
-      "tier": 1,
-      "ogp_image_url": "https://media.wwdjapan.com/wp-content/uploads/2026/07/12073403/OG3%E6%9E%9A-%E3%81%AE%E3%82%B3%E3%83%94%E3%83%BC.jpg",
-      "ogp_title": "【2026年秋コスメ】「スック」は“螺鈿”の多彩なきらめきを表現　新作リップや限定アイカラーなど - WWDJAPAN ‐ 最新ファッション＆ビューティニュース情報",
-      "ogp_description": "「スック（SUQQU）」は7月17日、2026年秋カラーコレクションを発売する。新作リキッドリップをはじめ、アイシャドウ、ブラッシュ、フェイスカラー、ネイルカラ…"
     }
   ]
 }
