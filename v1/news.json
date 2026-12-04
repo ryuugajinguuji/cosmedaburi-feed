@@ -1,7 +1,33 @@
 {
-  "version": 212,
-  "generated_at": "2026-12-02T06:32:44.564Z",
+  "version": 213,
+  "generated_at": "2026-12-04T04:38:55.459Z",
   "items": [
+    {
+      "id": "2026-12-04-rom-nd-e7b85512",
+      "brand": "rom&nd",
+      "product_line": "",
+      "released_at": "2026-12-04",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000480.000076505.html",
+      "note": "",
+      "category": "cheek",
+      "tier": 1,
+      "ogp_image_url": "https://prcdn.freetls.fastly.net/release_image/76505/480/76505-480-bb733d59ebd5552811f212b336d92db7-1774x887.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260",
+      "ogp_title": "冬のモルモルメイクも思い通り！　rom&nd「豆乳エディション」から待望のアイパレット＆チークが日本上陸",
+      "ogp_description": "株式会社韓国高麗人蔘社のプレスリリース（2026年12月4日 11時04分）冬のモルモルメイクも思い通り！　rom&nd「豆乳エディション」から待望のアイパレッ…"
+    },
+    {
+      "id": "2026-12-04-unknown-f01327aa",
+      "brand": "セザンヌ",
+      "product_line": "",
+      "released_at": "2026-12-04",
+      "source_url": "https://oggi.jp/7989291",
+      "note": "",
+      "category": "lip",
+      "tier": 1,
+      "ogp_image_url": "https://oggi.jp/wp-content/uploads/2026/11/lip-2.jpg",
+      "ogp_title": "私的プチプラヒット賞は、ZARAでつくるモノトーンコーデとセザンヌの“烏龍茶リップ” | Oggi.jp",
+      "ogp_description": null
+    },
     {
       "id": "2026-12-02-unknown-89fb5483",
       "brand": "キスミー",
@@ -2595,32 +2621,6 @@
       "ogp_image_url": "https://prcdn.freetls.fastly.net/release_image/72864/288/72864-288-b21fe02105324da90d74c795be2483e8-1080x1080.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260",
       "ogp_title": "生肌質感ハイカバーつづく。キメの形を美しく再現し、生き生きとした肌仕上がりを叶えるファンデーション登場「ソフィーナ　プリマヴィスタ　生肌カバーバーム　ファンデーション」",
       "ogp_description": "花王株式会社（Kao Beauty Brands）のプレスリリース（2026年7月15日 11時00分）生肌質感ハイカバーつづく。キメの形を美しく再現し、生き生…"
-    },
-    {
-      "id": "2026-07-14-unknown-6ba428a3",
-      "brand": "ちふれ",
-      "product_line": "",
-      "released_at": "2026-07-14",
-      "source_url": "https://www.wwdjapan.com/articles/2450378",
-      "note": "",
-      "category": "cheek",
-      "tier": 1,
-      "ogp_image_url": "https://media.wwdjapan.com/wp-content/uploads/2026/07/14214000/20260713_CHIFURE_og.jpg",
-      "ogp_title": "「ちふれ」が“女子高生”との接点強化　マツキヨココカラ限定のチーク投入、ルースパウダーを刷新 - WWDJAPAN ‐ 最新ファッション＆ビューティニュース情報",
-      "ogp_description": "ちふれ化粧品は今秋、主力ブランド「ちふれ（CHIFURE）」からチーク、ルースパウダー、マットリップを発売する。8月10日にマツキヨココカラ＆カンパニー限定の“…"
-    },
-    {
-      "id": "2026-07-14-unknown-cb8063de",
-      "brand": "シャネル",
-      "product_line": "",
-      "released_at": "2026-07-14",
-      "source_url": "https://oggi.jp/7894420",
-      "note": "",
-      "category": "info",
-      "tier": 2,
-      "ogp_image_url": "https://oggi.jp/wp-content/uploads/2026/07/260713chatop.jpg",
-      "ogp_title": "シャネル｜ゲーム着想の限定ウォッチ4モデル、ピクセルキャラクターやトランプなどをモチーフにブラック＆ホワイトで表現 | Oggi.jp",
-      "ogp_description": null
     }
   ]
 }
