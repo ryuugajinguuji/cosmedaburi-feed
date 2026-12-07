@@ -1,7 +1,22 @@
 {
-  "version": 213,
-  "generated_at": "2026-12-04T04:38:55.459Z",
+  "version": 214,
+  "generated_at": "2026-12-07T22:29:41.368Z",
   "items": [
+    {
+      "id": "2026-12-07-unknown-11ff3711",
+      "brand": "unknown",
+      "product_line": "",
+      "hex": "C8A882",
+      "hex_origin": "estimated",
+      "released_at": "2026-12-07",
+      "source_url": "https://cancam.jp/archives/1774070",
+      "note": "",
+      "category": "info",
+      "tier": 3,
+      "ogp_image_url": "https://cancam.jp/wp-content/uploads/2026/12/08/cztop.jpg",
+      "ogp_title": "【セザンヌ・12月上旬発売】桜色の粘膜ベージュリップ＆マットハイライトで冬でもくすみレス♡",
+      "ogp_description": "新作コスメをチェック！│コスメカレンダー 発売日：12月上旬 ブランド：セザンヌ 商品名： ウォータリーティン"
+    },
     {
       "id": "2026-12-04-rom-nd-e7b85512",
       "brand": "rom&nd",
@@ -2608,19 +2623,6 @@
       "ogp_image_url": "https://media.wwdjapan.com/wp-content/uploads/2026/07/15120824/og26luscious_sample_layout_16_9_yoko.jpg",
       "ogp_title": "「エトヴォス」が化粧下地とハイライトをリニューアル　潤いあふれる艶肌に - WWDJAPAN ‐ 最新ファッション＆ビューティニュース情報",
       "ogp_description": "「エトヴォス（ETVOS）」は9月2日、主力の化粧下地とハイライトバームをリニューアルし、“ミネラルリペアベース”［SPF35・PA+++］（全4色、各5445…"
-    },
-    {
-      "id": "2026-07-15-unknown-a835afb2",
-      "brand": "ソフィーナ",
-      "product_line": "",
-      "released_at": "2026-07-15",
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000288.000072864.html",
-      "note": "",
-      "category": "base",
-      "tier": 1,
-      "ogp_image_url": "https://prcdn.freetls.fastly.net/release_image/72864/288/72864-288-b21fe02105324da90d74c795be2483e8-1080x1080.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260",
-      "ogp_title": "生肌質感ハイカバーつづく。キメの形を美しく再現し、生き生きとした肌仕上がりを叶えるファンデーション登場「ソフィーナ　プリマヴィスタ　生肌カバーバーム　ファンデーション」",
-      "ogp_description": "花王株式会社（Kao Beauty Brands）のプレスリリース（2026年7月15日 11時00分）生肌質感ハイカバーつづく。キメの形を美しく再現し、生き生…"
     }
   ]
 }
